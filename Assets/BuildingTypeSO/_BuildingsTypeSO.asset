@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a996e16a091a4448b3ef5bb1920a6a3, type: 3}
+  m_Name: _BuildingsTypeSO
+  m_EditorClassIdentifier: 
+  buildingsTypeSO:
+  - {fileID: 11400000, guid: 5dfd64dd61585ad498764d5c18917d01, type: 2}
+  - {fileID: 11400000, guid: 13d550339a8ed4b44b14be6632d50cac, type: 2}

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee00ddd148a40074c82c32a936a8052e, type: 3}
+  m_Name: Sawmill
+  m_EditorClassIdentifier: 
+  buildingTypeName: SawMill
+  prefab: {fileID: 7917977159976811769, guid: 1cdbcc8f1505b514ca1d1904c809ef7e, type: 3}
+  sprite: {fileID: 21300000, guid: 27fbc597e68a2844a931bca35b968483, type: 3}
